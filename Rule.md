@@ -1,10 +1,10 @@
 <html>
 <body>
-<!--StartFragment--><h1>코딩 컨벤션</h1>
-<ul>
-<li><strong>naver-coding-convention</strong></li>
-</ul>
-<br>
+
+# 코드 컨벤션
+* 네이버 code style 적용을 적용한다 [(네이버 코드 컨벤션)](https://naver.github.io/hackday-conventions-java/)
+* 플러그인을 사용하여 코드 컨벤션을 유지한다.
+
 <h1>API URL 규칙</h1>
 <h3>1. HTTP method + 리소스(명사)를 기본으로 한다. 행위(동사)는 지양한다.</h3>
 
