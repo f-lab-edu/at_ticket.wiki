@@ -23,8 +23,3 @@
 에티켓(etiquette)이라고 불렀고, 여기에서 티켓(ticket)이 유래되었다고 합니다. 
 
 앳티켓은 "**etiquette at ticket**"이라는 슬로건을 가지고, 에티켓이 지켜지는 문화생활을 만들어가고 싶습니다.
-
-# 🎫 WIKI 목차 
-
-*  [Use Case](https://github.com/f-lab-edu/at_ticket/wiki/Use-Case)
-*  [API Spec](https://docs.google.com/spreadsheets/d/10sVzK3ziUjKJaNIprJiefk7_95CV-rQY-t8JKOKratk/edit?usp=sharing)
