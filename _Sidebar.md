@@ -9,7 +9,7 @@
 </ul> 
 <h1>🛠Issue</h1>
 <u1>
-    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--No.1"> [Issue #1] 좌석‐등급 매핑에 관하여</a>
+    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%2311"> [Issue #1] 좌석‐등급 매핑에 관하여</a>
 </li>
 </ul> 
 
