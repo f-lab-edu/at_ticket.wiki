@@ -1,7 +1,7 @@
 <h1>🎫Home</h1>
 <u1>
     <li>🎫<a href="https://github.com/f-lab-edu/at_ticket/wiki">At ticket이란? </a></li>
-    <li>📑<a href="https://github.com/f-lab-edu/at_ticket/wiki/Use-Casei">Use case</a></li>
+    <li>📑<a href="https://github.com/f-lab-edu/at_ticket/wiki/Use-Case">Use case</a></li>
 </ul>
 <h1>📚Rule</h1> 
 <u1>
