@@ -1,6 +1,4 @@
-<html>
-<body>
-# [Issue #1] 좌석‐등급 매핑에 관하여
+# [Issue No.1] 좌석‐등급 매핑에 관하여
 
 <br><br><br>
 
@@ -31,6 +29,3 @@ showid | 등급 | 좌석 Id 리스트
 
 
 
-<!--EndFragment-->
-</body>
-</html>
