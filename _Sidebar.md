@@ -6,11 +6,15 @@
 <u1>
     <li>📑<a href="https://github.com/f-lab-edu/at_ticket/wiki/Use-Case">Use case</a></li>
     <li><a href="https://github.com/f-lab-edu/at_ticket/wiki/Rule">📃Coding Rule</a></li>
+    <li><a href="https://github.com/f-lab-edu/at_ticket/wiki/proto-type">📅 화면 ProtoType 스케치</a></li>
 </ul> 
+
 <h1>🛠Issue</h1>
 <u1>
-    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231"> [Issue #1] 좌석‐등급 매핑에 관하여</a>
-</li>
+    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a>
+    </li>
+    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%232">비동기로 메일 알림 보내기</a>
+    </li>
 </ul> 
 
     
