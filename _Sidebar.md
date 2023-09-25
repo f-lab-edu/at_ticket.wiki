@@ -15,6 +15,10 @@
     </li>
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%232">비동기로 메일 알림 보내기</a>
     </li>
+        <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%233"> CI/CD를 구축해보자</a>
+    </li>
+
+   
 </ul> 
 
     
