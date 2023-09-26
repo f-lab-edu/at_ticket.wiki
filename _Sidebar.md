@@ -17,6 +17,10 @@
     </li>
         <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%233"> CI/CD를 구축해보자</a>
     </li>
+  </li>
+    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%234">API 문서 자동화를 사용해보자</a>
+     </li>
+
 
    
 </ul> 
