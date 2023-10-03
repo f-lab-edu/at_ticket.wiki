@@ -11,8 +11,6 @@
 
 <h1>🛠Issue</h1>
 <u1>
-    <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a>
-    </li>
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%232">비동기로 메일 알림 보내기</a>
     </li>
         <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%233"> CI/CD를 구축해보자</a>
@@ -20,9 +18,12 @@
   </li>
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue-%234">API 문서 자동화를 사용해보자</a>
      </li>
-
-
-   
+       <li> <a href="">성능 테스트기 1 </a> </li>
 </ul> 
 
-    
+<h2>💭논의 사항</h2>
+<u1>
+     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a>
+    </li>
+    <li> <a href="">어디까지 Common 모듈에 작성하면 좋을까? </a> </li>
+</ul> 
