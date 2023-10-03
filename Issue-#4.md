@@ -220,11 +220,11 @@ Rest doc을 사용해 작성된 At_ticket API 명세는  []()
 
 
 ### 참고
-https://docs.spring.io/spring-restdocs/docs/2.0.8.BUILD-SNAPSHOT/reference/html5/
-https://www.baeldung.com/swagger-set-example-description
-https://hudi.blog/spring-rest-docs/
-https://tecoble.techcourse.co.kr/post/2020-08-19-rest-assured-vs-mock-mvc/
-https://woowabros.github.io/experience/2018/12/28/spring-rest-docs.html
+https://docs.spring.io/spring-restdocs/docs/2.0.8.BUILD-SNAPSHOT/reference/html5/  
+https://www.baeldung.com/swagger-set-example-description  
+https://hudi.blog/spring-rest-docs/  
+https://tecoble.techcourse.co.kr/post/2020-08-19-rest-assured-vs-mock-mvc/  
+https://woowabros.github.io/experience/2018/12/28/spring-rest-docs.html  
 
 
 
