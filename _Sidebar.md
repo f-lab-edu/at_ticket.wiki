@@ -23,7 +23,6 @@
 
 <h2>💭논의 사항</h2>
 <u1>
-     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a>
-    </li>
-    <li> <a href="">어디까지 Common 모듈에 작성하면 좋을까? </a> </li>
+     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a></li>
+    <li> <a href="">Common 모듈에 무얼 작성하면 좋을까? </a> </li>
 </ul> 
