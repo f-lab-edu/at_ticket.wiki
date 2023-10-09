@@ -19,6 +19,7 @@
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue-%234">API 문서 자동화를 사용해보자</a>
      </li>
        <li> <a href="">성능 테스트기 1 </a> </li>
+  <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/issue-reservation">예약하기 - 선좌석 예약 방식</a></li>
 </ul> 
 
 <h2>💭논의 사항</h2>
