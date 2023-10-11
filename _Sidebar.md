@@ -18,8 +18,7 @@
   </li>
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue-%234">API 문서 자동화를 사용해보자</a>
      </li>
-       <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%84%B1%EB%8A%A5-%EC%A7%80%ED%91%9C%EB%9E%80
-">성능 지표</a> </li>
+       <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%84%B1%EB%8A%A5-%EC%A7%80%ED%91%9C">성능 지표</a> </li>
        <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%84%B1%EB%8A%A5-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B8%B0">성능 단위 테스트기</a> </li>
         <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/issue-reservation">예약하기 - 선좌석 예약 방식</a></li>
 </ul> 
