@@ -206,9 +206,8 @@ dependencies {
 
 <br>
 
-Rest Doc을 사용하기 위한 설정을 해보았습니다.
-
-이제 테스트 코드를 통해 API명세를 작성하고, asciidoctor이라는 job을 실행하게 되면 자동으로 문서가 작성됩니다.
+문서 자동화를 위한 설정을 해보았습니다.
+사용하기로 한 Rest Doc에서는 이제 테스트 코드를 통해 API명세를 작성하고, asciidoctor이라는 Job을 실행하게 되면 자동으로 문서가 작성됩니다.
 
 
 저희가 작성한 테스트 코드는 👉 [깃헙 링크](https://github.com/f-lab-edu/at_ticket/tree/main/product/src/test/java/com/atticket/product/controller)에서 보실 수 있습니다.
