@@ -155,9 +155,9 @@ Markdown과 마찬가지로 글자로 문서를 작성할 수 있는 마크업 �
 
 ## build.gadle 환경 구성
 
-사용하기로 결정한 Rest doc과 AsciiDoc으로 문서를 생성할 수 있도록 환경설정을 해보겠습니다.
+사용하기로 결정한 Rest doc과 AsciiDoc으로 문서를 생성할 수 있도록 환경설정을 해보겠습니다.  
 
-공식 문서에서 보다 자세한 내용을 확인할 수 있습니다.
+공식 문서에서 보다 자세한 내용을 확인할 수 있습니다.  
 https://docs.spring.io/spring-restdocs/docs/2.0.8.BUILD-SNAPSHOT/reference/html5/
 
 
