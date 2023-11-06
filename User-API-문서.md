@@ -23,7 +23,7 @@ Table of Contents
 ### Request
 
 ```jsx
-POST /users **HTTP/1.1**Content-Type: application/json;charset=UTF-8
+POST /users HTTP/1.1 Content-Type: application/json;charset=UTF-8
 Accept: application/json
 Content-Length: 142
 Host: localhost:8080
@@ -72,7 +72,7 @@ Content-Length: 68
 ### Request
 
 ```jsx
-POST /users/token **HTTP/1.1**Content-Type: application/json;charset=UTF-8
+POST /users/token HTTP/1.1 Content-Type: application/json;charset=UTF-8
 Accept: application/json
 Content-Length: 56
 Host: localhost:8080
@@ -127,7 +127,7 @@ Content-Length: 327
 ### Request
 
 ```jsx
-GET /users **HTTP/1.1**Authorization: eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lk...
+GET /users HTTP/1.1 Authorization: eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lk...
 Host: localhost:8080
 ```
 
