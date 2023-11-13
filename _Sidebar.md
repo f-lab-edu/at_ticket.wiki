@@ -29,6 +29,7 @@
        <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%84%B1%EB%8A%A5-%EC%A7%80%ED%91%9C">성능 지표</a> </li>
        <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%84%B1%EB%8A%A5-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B8%B0">성능 단위 테스트기</a> </li>
         <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%98%88%EC%95%BD%ED%95%98%EA%B8%B0-%EC%88%98%EC%A0%95">예약하기 구현</a></li>
+<li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue%E2%80%90redis">레디스를 이용한 캐시서버 도입</a></li>
 </ul> 
 
 <h2>💭논의 사항</h2>
