@@ -44,17 +44,18 @@ Jenkins를 위한 별도의 서버를 두지 않고,  atticket을 배포할 서�
 1. 개발자가 코드를 깃허브에 푸시한다.
 2. 깃허브가 webhook을 통해, Jenkins로 요청을 보낸다.
 3. Jenkins가 도커를 사용하여 빌드 및 배포를 한다 
-    (도커로 빌드시에는 설정이 미리 작성되어있는 docker compose 파일을 이용합니다.)
+    (docker compose를 이용하여 배포 간소화)
 ```
 
  
-코드가 main branch 에 Push 되면 ``webhook`` 설정을 통하여 Jenkins가 main branch의 코드를 자동으로 pull 받아오게됩니다.  
+코드가 main branch 에 Push 되면 ``webhook`` 설정을 통하여 Jenkins가 main branch의 코드를 **자동으로 pull 받아오게 됩니다.**  
 
 저희 프로젝트는 서브 모듈 프로젝트로, 완전한 atticket 프로그램을 띄우기 위해서는 여러 모듈들을 전부 실행시켜주어야 할 필요가 있습니다.  
-로컬에서 빌드시에도 docker와 모듈간의 설정을 적어둔 ``docker compose`` 를 사용하여  간편하게 여러 모듈들을 실행시키고 있었습니다.
- 
-서버에 배포시길 때도 로컬에서 빌드시킬 때와 마찬가지로 container간의 설정을 적어둔 docker compose 파일을 이용하여 빌드과정을 거쳐 서버에 배포하게 됩니다.   
+
+서버에 배포시킬 때도 로컬에서 빌드시킬 때와 마찬가지로 배포시에도  ``docker compose`` 파일을 이용하여 배포하게 됩니다.  
+``docker compose`` 파일에는 배포에 필요한 설정이 적혀져 있습니다.   
+여러 모듈로 이루어진 프로젝트이기 때문에 자칫 배포에 여러 과정이 필요할 수 있지만, ``docker compose``를 사용하여 배포를 간단히 만들 수 있었습니다.
 
 
 
-![img](http://drive.google.com/uc?export=view&id=17-TpgedsLmHxQu1HfjmXMFdw0V5aJl4B)
+![img](http://drive.google.com/uc?export=view&id=1OVJ7YB9p2WCfQfqyifPHYS1SdrljAtW1)
