@@ -34,7 +34,7 @@
 
 <h2>💭논의 사항</h2>
 <u1>
-     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a>
-    </li>
+     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a></li>
+     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/issue-secret%E2%80%90config">Secret 정보 관리</a></li>
     <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue-%235">Common 모듈 사용시의 주의점</a> </li>
 </ul> 
