@@ -33,6 +33,10 @@
 <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue%E2%80%90redis">레디스를 이용한 캐시서버 도입</a></li>
 </ul> 
 
+<li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/%EC%98%88%EC%95%BD%ED%95%98%EA%B8%B0-API%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1%EC%9D%84-%EC%A0%9C%EC%96%B4%ED%95%B4%EB%B3%B4%EC%9E%90">예약하기 API의 동시성을 제어해보자</a></li>
+</ul> 
+
+
 <h2>💭논의 사항</h2>
 <u1>
      <li> <a href="https://github.com/f-lab-edu/at_ticket/wiki/Issue--%231">좌석‐등급 매핑 테이블 설계에 관하여</a></li>
