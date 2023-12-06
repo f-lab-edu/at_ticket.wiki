@@ -9,7 +9,7 @@
     <li><a href="https://github.com/f-lab-edu/at_ticket/wiki/proto-type">📅 화면 ProtoType 스케치</a></li>
 </ul> 
 
-<a href="https://github.com/f-lab-edu/at_ticket/wiki/At_Ticket_API_doc"> <h1>📙Api 문서</h1> </a>
+<h1><a href="https://github.com/f-lab-edu/at_ticket/wiki/At_Ticket_API_doc"> 📙Api 문서</a> </h1>
 <u1>
     <li><a href="https://github.com/f-lab-edu/at_ticket/wiki/Product-API-%EB%AC%B8%EC%84%9C">📃 상품 관련 API 문서</a></li>
     <li><a href="https://github.com/f-lab-edu/at_ticket/wiki/Show-API-%EB%AC%B8%EC%84%9C">📃 공연 관련 API 문서</a></li>
